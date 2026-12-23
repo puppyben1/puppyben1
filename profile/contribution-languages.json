@@ -1,68 +1,68 @@
 {
   "username": "puppyben1",
   "scope": "source-code additions in merged pull requests",
-  "merged_pull_requests": 43,
-  "total_additions": 179303,
+  "merged_pull_requests": 44,
+  "total_additions": 180216,
   "languages": [
     {
       "language": "TypeScript",
       "additions": 85301,
-      "percentage": 47.5737
+      "percentage": 47.3326
     },
     {
       "language": "Rust",
-      "additions": 41220,
-      "percentage": 22.989
+      "additions": 42133,
+      "percentage": 23.3792
     },
     {
       "language": "Swift",
       "additions": 40525,
-      "percentage": 22.6014
+      "percentage": 22.4869
     },
     {
       "language": "Python",
       "additions": 5454,
-      "percentage": 3.0418
+      "percentage": 3.0264
     },
     {
       "language": "C++",
       "additions": 3877,
-      "percentage": 2.1623
+      "percentage": 2.1513
     },
     {
       "language": "CSS",
       "additions": 1455,
-      "percentage": 0.8115
+      "percentage": 0.8074
     },
     {
       "language": "Go",
       "additions": 887,
-      "percentage": 0.4947
+      "percentage": 0.4922
     },
     {
       "language": "Shell",
       "additions": 314,
-      "percentage": 0.1751
+      "percentage": 0.1742
     },
     {
       "language": "Astro",
       "additions": 217,
-      "percentage": 0.121
+      "percentage": 0.1204
     },
     {
       "language": "Kotlin",
       "additions": 27,
-      "percentage": 0.0151
+      "percentage": 0.015
     },
     {
       "language": "Java",
       "additions": 15,
-      "percentage": 0.0084
+      "percentage": 0.0083
     },
     {
       "language": "Ruby",
       "additions": 10,
-      "percentage": 0.0056
+      "percentage": 0.0055
     },
     {
       "language": "JavaScript",
